@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Catálogo Completo - Ferretería IGNACIO</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        body { font-family: 'Inter', sans-serif; background-color: #f8f9fa; }
+        .card-product { transition: transform 0.3s ease; border: none; border-radius: 12px; display: flex; flex-direction: column; height: 100%; }
+        .card-product:hover { transform: translateY(-8px); box-shadow: 0 10px 20px rgba(0,0,0,0.1); }
+        .img-container { height: 160px; display: flex; align-items: center; justify-content: center; padding: 10px; overflow: hidden; background-color: #fdfdfd; }
+        .img-container img { max-height: 100%; max-width: 100%; object-fit: contain; }
+        .category-header { border-left: 5px solid #d9411e; padding-left: 15px; margin: 50px 0 25px 0; }
+        .btn-rosita { background-color: #d9411e; color: white; border-radius: 8px; font-weight: bold; margin-top: auto; }
+        .btn-rosita:hover { background-color: #b53518; color: white; }
+    </style>
+</head>
+<body>
+
+    <nav class="navbar navbar-expand-lg navbar-light bg-white sticky-top shadow-sm">
+        <div class="container">
+            <a class="navbar-brand fw-bold text-danger" href="index.html">IGNACIO</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto fw-bold">
+                    <li class="nav-item"><a class="nav-link" href="index.html">INICIO</a></li>
+                    <li class="nav-item"><a class="nav-link" href="nosotros.html">NOSOTROS</a></li>
+                    <li class="nav-item"><a class="nav-link active text-danger" href="productos.html">CATÁLOGO</a></li>
+                    <li class="nav-item"><a class="nav-link" href="contacto.html">CONTACTO</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container my-5">
+        <h1 class="text-center fw-800 display-4">CATÁLOGO DE PRODUCTOS</h1>
+        <p class="text-center text-muted mb-5">Todo lo que necesitas para tu obra en un solo lugar</p>
+
+        <div class="category-header"><h2 class="fw-bold h4">Herramientas Manuales y Eléctricas</h2></div>
+        <div class="row row-cols-1 row-cols-sm-2 row-cols-md-3 row-cols-lg-5 g-4">
+            <div class="col"><div class="card card-product p-3 shadow-sm"><div class="img-container"><img src="img/taladro.jpg"></div><div class="card-body p-0 text-center"><h6>Taladro Percutor</h6><p class="text-danger fw-bold">Bs. 840</p><button class="btn btn-rosita btn-sm w-100">Añadir</button></div></div></div>
+            <div class="col"><div class="card card-product p-3 shadow-sm"><div class="img-container"><img src="img/circular.jpg"></div><div class="card-body p-0 text-center"><h6>Sierra Circular</h6><p class="text-danger fw-bold">Bs. 1200</p><button class="btn btn-rosita btn-sm w-100">Añadir</button></div></div></div>
+            <div class="col"><div class="card card-product p-3 shadow-sm"><div class="img-container"><img src="img/amoladora.jfif"></div><div class="card-body p-0 text-center"><h6>Amoladora 4.5"</h6><p class="text-danger fw-bold">Bs. 450</p><button class="btn btn-rosita btn-sm w-100">Añadir</button></div></div></div>
+            <div class="col"><div class="card card-product p-3 shadow-sm"><div class="img-container"><img src="img/llavesCorona.png"></div><div class="card-body p-0 text-center"><h6>Llaves Corona</h6><p class="text-danger fw-bold">Bs. 215</p><button class="btn btn-rosita btn-sm w-100">Añadir</button></div></div></div>
+            <div class="col"><div class="card card-product p-3 shadow-sm"><div class="img-container"><img src="img/galpon.jpg"></div><div class="card-body p-0 text-center"><h6>Martillo Galpón</h6><p class="text-danger fw-bold">Bs. 85</p><button class="btn btn-rosita btn-sm w-100">Añadir</button></div></div></div>
+        </div>
+
+        <div class="category-header"><h2 class="fw-bold h4">Tornillería y Fijaciones</h2></div>
+        <div class="row row-cols-1 row-cols-sm-2 row-cols-md-3 row-cols-lg-5 g-4">
+            <div class="col"><div class="card card-product p-3 shadow-sm"><div class="img-container"><img src="img/perno.jfif"></div><div class="card-body p-0 text-center"><h6>Perno G8 x 2"</h6><p class="text-danger fw-bold">Bs. 5</p><button class="btn btn-rosita btn-sm w-100">Añadir</button></div></div></div>
+            <div class="col"><div class="card card-product p-3 shadow-sm"><div class="img-container"><img src="img/taco.jfif"></div><div class="card-body p-0 text-center"><h6>Taco Expansivo</h6><p class="text-danger fw-bold">Bs. 12</p><button class="btn btn-rosita btn-sm w-100">Añadir</button></div></div></div>
+            <div class="col"><div class="card card-product p-3 shadow-sm"><div class="img-container"><img src="img/tornillo.jpg"></div><div class="card-body p-0 text-center"><h6>Tornillo Drywall</h6><p class="text-danger fw-bold">Bs. 35</p><button class="btn btn-rosita btn-sm w-100">Añadir</button></div></div></div>
+            <div class="col"><div class="card card-product p-3 shadow-sm"><div class="img-container"><img src="img/arandela.jpg"></div><div class="card-body p-0 text-center"><h6>Arandela Presión</h6><p class="text-danger fw-bold">Bs. 1</p><button class="btn btn-rosita btn-sm w-100">Añadir</button></div></div></div>
+            <div class="col"><div class="card card-product p-3 shadow-sm"><div class="img-container"><img src="img/remaches.jpg"></div><div class="card-body p-0 text-center"><h6>Remache Pop</h6><p class="text-danger fw-bold">Bs. 25</p><button class="btn btn-rosita btn-sm w-100">Añadir</button></div></div></div>
+        </div>
+
+        <div class="category-header"><h2 class="fw-bold h4">Materiales de Construcción</h2></div>
+        <div class="row row-cols-1 row-cols-sm-2 row-cols-md-3 row-cols-lg-5 g-4">
+            <div class="col"><div class="card card-product p-3 shadow-sm"><div class="card-body p-0 text-center"><img src="img/cemento.jpg"></div><div class="card-body p-0 text-center"></div><h6>Cemento IP-30</h6><p class="text-danger fw-bold">Bs. 52</p><button class="btn btn-rosita btn-sm w-100">Añadir</button></div></div></div>
+            <div class="col"><div class="card card-product p-3 shadow-sm"><div class="card-body p-0 text-center"><img src="img/fierro.jpg"></div><div class="card-body p-0 text-center"></div><h6>Fierro 12mm</h6><p class="text-danger fw-bold">Bs. 78</p><button class="btn btn-rosita btn-sm w-100">Añadir</button></div></div></div>
+            <div class="col"><div class="card card-product p-3 shadow-sm"><div class="card-body p-0 text-center"><img src="img/ladrllo.jfif"></div><div class="card-body p-0 text-center"></div><h6>Ladrillo 6H</h6><p class="text-danger fw-bold">Bs. 1.20</p><button class="btn btn-rosita btn-sm w-100">Añadir</button></div></div></div>
+            <div class="col"><div class="card card-product p-3 shadow-sm"><div class="card-body p-0 text-center"><img src="img/malla.jfif"></div><div class="card-body p-0 text-center"></div><h6>Malla Electrosoldada</h6><p class="text-danger fw-bold">Bs. 340</p><button class="btn btn-rosita btn-sm w-100">Añadir</button></div></div></div>
+            <div class="col"><div class="card card-product p-3 shadow-sm"><div class="card-body p-0 text-center"><img src="img/yeso.png"></div><div class="card-body p-0 text-center"></div><h6>Yeso Construcción</h6><p class="text-danger fw-bold">Bs. 28</p><button class="btn btn-rosita btn-sm w-100">Añadir</button></div></div></div>
+        </div>
+
+        <div class="category-header"><h2 class="fw-bold h4">Productos de Plomería / Tornería</h2></div>
+        <div class="row row-cols-1 row-cols-sm-2 row-cols-md-3 row-cols-lg-5 g-4">
+            <div class="col"><div class="card card-product p-3 shadow-sm"><div class="card-body p-0 text-center"><h6>Tubo PVC 1/2"</h6><p class="text-danger fw-bold">Bs. 22</p><button class="btn btn-rosita btn-sm w-100">Añadir</button></div></div></div>
+            <div class="col"><div class="card card-product p-3 shadow-sm"><div class="card-body p-0 text-center"><h6>Codo Termofusión</h6><p class="text-danger fw-bold">Bs. 5</p><button class="btn btn-rosita btn-sm w-100">Añadir</button></div></div></div>
+            <div class="col"><div class="card card-product p-3 shadow-sm"><div class="card-body p-0 text-center"><h6>Grifería Cocina</h6><p class="text-danger fw-bold">Bs. 145</p><button class="btn btn-rosita btn-sm w-100">Añadir</button></div></div></div>
+            <div class="col"><div class="card card-product p-3 shadow-sm"><div class="card-body p-0 text-center"><h6>Teflón Industrial</h6><p class="text-danger fw-bold">Bs. 8</p><button class="btn btn-rosita btn-sm w-100">Añadir</button></div></div></div>
+            <div class="col"><div class="card card-product p-3 shadow-sm"><div class="card-body p-0 text-center"><h6>Pegamento PVC</h6><p class="text-danger fw-bold">Bs. 15</p><button class="btn btn-rosita btn-sm w-100">Añadir</button></div></div></div>
+        </div>
+
+        <div class="category-header"><h2 class="fw-bold h4">Material Eléctrico</h2></div>
+        <div class="row row-cols-1 row-cols-sm-2 row-cols-md-3 row-cols-lg-5 g-4">
+            <div class="col"><div class="card card-product p-3 shadow-sm"><div class="card-body p-0 text-center"><h6>Cable Nro 12</h6><p class="text-danger fw-bold">Bs. 280</p><button class="btn btn-rosita btn-sm w-100">Añadir</button></div></div></div>
+            <div class="col"><div class="card card-product p-3 shadow-sm"><div class="card-body p-0 text-center"><h6>Interruptor Simple</h6><p class="text-danger fw-bold">Bs. 12</p><button class="btn btn-rosita btn-sm w-100">Añadir</button></div></div></div>
+            <div class="col"><div class="card card-product p-3 shadow-sm"><div class="card-body p-0 text-center"><h6>Foco LED 12W</h6><p class="text-danger fw-bold">Bs. 15</p><button class="btn btn-rosita btn-sm w-100">Añadir</button></div></div></div>
+            <div class="col"><div class="card card-product p-3 shadow-sm"><div class="card-body p-0 text-center"><h6>Cinta Aislante</h6><p class="text-danger fw-bold">Bs. 7</p><button class="btn btn-rosita btn-sm w-100">Añadir</button></div></div></div>
+            <div class="col"><div class="card card-product p-3 shadow-sm"><div class="card-body p-0 text-center"><h6>Tablero Eléctrico</h6><p class="text-danger fw-bold">Bs. 85</p><button class="btn btn-rosita btn-sm w-100">Añadir</button></div></div></div>
+        </div>
+
+        <div class="category-header"><h2 class="fw-bold h4">Pintura</h2></div>
+        <div class="row row-cols-1 row-cols-sm-2 row-cols-md-3 row-cols-lg-5 g-4">
+            <div class="col"><div class="card card-product p-3 shadow-sm"><div class="card-body p-0 text-center"><h6>Látex Interior 20L</h6><p class="text-danger fw-bold">Bs. 320</p><button class="btn btn-rosita btn-sm w-100">Añadir</button></div></div></div>
+            <div class="col"><div class="card card-product p-3 shadow-sm"><div class="card-body p-0 text-center"><h6>Esmalte Sintético</h6><p class="text-danger fw-bold">Bs. 45</p><button class="btn btn-rosita btn-sm w-100">Añadir</button></div></div></div>
+            <div class="col"><div class="card card-product p-3 shadow-sm"><div class="card-body p-0 text-center"><h6>Brocha 3"</h6><p class="text-danger fw-bold">Bs. 18</p><button class="btn btn-rosita btn-sm w-100">Añadir</button></div></div></div>
+            <div class="col"><div class="card card-product p-3 shadow-sm"><div class="card-body p-0 text-center"><h6>Rodillo Antigota</h6><p class="text-danger fw-bold">Bs. 35</p><button class="btn btn-rosita btn-sm w-100">Añadir</button></div></div></div>
+            <div class="col"><div class="card card-product p-3 shadow-sm"><div class="card-body p-0 text-center"><h6>Thinner 1L</h6><p class="text-danger fw-bold">Bs. 22</p><button class="btn btn-rosita btn-sm w-100">Añadir</button></div></div></div>
+        </div>
+
+        <div class="category-header"><h2 class="fw-bold h4">Artículos de Cerrajería</h2></div>
+        <div class="row row-cols-1 row-cols-sm-2 row-cols-md-3 row-cols-lg-5 g-4">
+            <div class="col"><div class="card card-product p-3 shadow-sm"><div class="card-body p-0 text-center"><h6>Chapa Exterior</h6><p class="text-danger fw-bold">Bs. 185</p><button class="btn btn-rosita btn-sm w-100">Añadir</button></div></div></div>
+            <div class="col"><div class="card card-product p-3 shadow-sm"><div class="card-body p-0 text-center"><h6>Candado 50mm</h6><p class="text-danger fw-bold">Bs. 65</p><button class="btn btn-rosita btn-sm w-100">Añadir</button></div></div></div>
+            <div class="col"><div class="card card-product p-3 shadow-sm"><div class="card-body p-0 text-center"><h6>Bisagra Munición</h6><p class="text-danger fw-bold">Bs. 15</p><button class="btn btn-rosita btn-sm w-100">Añadir</button></div></div></div>
+            <div class="col"><div class="card card-product p-3 shadow-sm"><div class="card-body p-0 text-center"><h6>Cerradura Pomo</h6><p class="text-danger fw-bold">Bs. 95</p><button class="btn btn-rosita btn-sm w-100">Añadir</button></div></div></div>
+            <div class="col"><div class="card card-product p-3 shadow-sm"><div class="card-body p-0 text-center"><h6>Duplicado Llave</h6><p class="text-danger fw-bold">Bs. 10</p><button class="btn btn-rosita btn-sm w-100">Añadir</button></div></div></div>
+        </div>
+
+        <div class="category-header"><h2 class="fw-bold h4">Otros</h2></div>
+        <div class="row row-cols-1 row-cols-sm-2 row-cols-md-3 row-cols-lg-5 g-4">
+            <div class="col"><div class="card card-product p-3 shadow-sm"><div class="card-body p-0 text-center"><h6>Escalera Aluminio</h6><p class="text-danger fw-bold">Bs. 450</p><button class="btn btn-rosita btn-sm w-100">Añadir</button></div></div></div>
+            <div class="col"><div class="card card-product p-3 shadow-sm"><div class="card-body p-0 text-center"><h6>Carretilla Reforzada</h6><p class="text-danger fw-bold">Bs. 380</p><button class="btn btn-rosita btn-sm w-100">Añadir</button></div></div></div>
+            <div class="col"><div class="card card-product p-3 shadow-sm"><div class="card-body p-0 text-center"><h6>Guantes Cuero</h6><p class="text-danger fw-bold">Bs. 25</p><button class="btn btn-rosita btn-sm w-100">Añadir</button></div></div></div>
+            <div class="col"><div class="card card-product p-3 shadow-sm"><div class="card-body p-0 text-center"><h6>Casco Seguridad</h6><p class="text-danger fw-bold">Bs. 45</p><button class="btn btn-rosita btn-sm w-100">Añadir</button></div></div></div>
+            <div class="col"><div class="card card-product p-3 shadow-sm"><div class="card-body p-0 text-center"><h6>Lentes Protección</h6><p class="text-danger fw-bold">Bs. 15</p><button class="btn btn-rosita btn-sm w-100">Añadir</button></div></div></div>
+        </div>
+
+    </div>
+
+    <footer class="bg-dark text-white py-5">
+        <div class="container text-center">
+            <h5 class="fw-bold mb-3">IGNACIO ORURO</h5>
+            <p class="small text-muted mb-0">© 2024 Ignacio Oruro. Professional Hardware Solutions.</p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

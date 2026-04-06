@@ -1,0 +1,191 @@
+/* Configuración General - Basado en la identidad de ROSITA */
+:root {
+    --rosita-red: #d9411e;      /* Naranja/Rojo Industrial */
+    --rosita-dark: #1a1d20;     /* Gris Oscuro para Footer y Textos */
+    --rosita-light: #f8f9fa;    /* Fondo claro */
+    --transition: all 0.3s cubic-bezier(0.25, 0.8, 0.25, 1);
+}
+
+body {
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+    background-color: var(--rosita-light);
+    color: var(--rosita-dark);
+}
+
+/* Estilos de Navegación */
+.navbar-brand {
+    letter-spacing: 1px;
+    font-size: 1.5rem;
+}
+
+.nav-link {
+    font-weight: 500;
+    transition: var(--transition);
+}
+
+.nav-link:hover {
+    color: var(--rosita-red) !important;
+}
+
+.nav-link.active {
+    color: var(--rosita-red) !important;
+    border-bottom: 2px solid var(--rosita-red);
+}
+
+/* Hero Section (Inicio) */
+.hero-section {
+    position: relative;
+    overflow: hidden;
+}
+
+.hero-section h1 {
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+}
+
+/* Tarjetas de Categorías (Interactividad) */
+.category-card {
+    border: 1px solid rgba(0,0,0,0.05);
+    background: white;
+    cursor: pointer;
+    transition: var(--transition);
+}
+
+.category-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 30px rgba(0,0,0,0.1);
+    border-color: var(--rosita-red);
+}
+
+/* Tarjetas de Productos (Catálogo) [cite: 3, 9] */
+.card-product {
+    border-radius: 15px;
+    border: none;
+    transition: var(--transition);
+    background: white;
+}
+
+.card-product:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.08);
+}
+
+.card-product img {
+    transition: transform 0.5s ease;
+}
+
+.card-product:hover img {
+    transform: scale(1.05);
+}
+
+/* Botones Personalizados */
+.btn-rosita {
+    background-color: var(--rosita-red);
+    border: none;
+    color: white;
+    padding: 10px 25px;
+    transition: var(--transition);
+}
+
+.btn-rosita:hover {
+    background-color: #b53518;
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(217, 65, 30, 0.3);
+}
+
+/* Secciones de Título (Headers de Categoría) [cite: 3] */
+.category-header {
+    border-left: 6px solid var(--rosita-red);
+    padding-left: 1.5rem;
+    margin-bottom: 2rem;
+    background: linear-gradient(to right, rgba(217, 65, 30, 0.05), transparent);
+}
+
+/* Formulario de Contacto [cite: 10] */
+.form-control:focus {
+    border-color: var(--rosita-red);
+    box-shadow: 0 0 0 0.25rem rgba(217, 65, 30, 0.1);
+}
+
+/* Footer [cite: 7, 8] */
+footer {
+    background-color: var(--rosita-dark);
+    border-top: 4px solid var(--rosita-red);
+}
+
+/* Ajustes para móviles */
+@media (max-width: 768px) {
+    .hero-section {
+        height: auto;
+        padding: 60px 0;
+    }
+    
+    .category-header {
+        font-size: 1.5rem;
+    }
+}
+/* Fuerza a todas las imágenes a tener la misma altura */
+.card-product img {
+    height: 200px; /* Ajusta esta altura según tu preferencia */
+    object-fit: contain; /* Mantiene la proporción sin recortar la herramienta */
+    padding: 15px;
+    background-color: #fdfdfd;
+}
+
+/* Alinea el contenido de la tarjeta para que los botones queden parejos */
+.card-product {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+}
+
+.card-product .card-body {
+    display: flex;
+    flex-direction: column;
+    flex-grow: 1; /* Empuja el botón hacia abajo si el texto es corto */
+}
+/* --- CORRECCIÓN DE TAMAÑOS --- */
+.card-product {
+    display: flex;
+    flex-direction: column;
+    height: 100%; /* Fuerza a todas las tarjetas a medir lo mismo */
+    border: none;
+    border-radius: 12px;
+    transition: transform 0.3s ease;
+}
+
+.card-product:hover {
+    transform: translateY(-5px);
+}
+
+.img-container {
+    height: 200px; /* Altura fija para el contenedor de imagen */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+    padding: 15px;
+}
+
+.img-container img {
+    max-height: 100%;
+    max-width: 100%;
+    object-fit: contain; /* Evita que la imagen se deforme */
+}
+
+.card-body {
+    display: flex;
+    flex-direction: column;
+    flex-grow: 1;
+}
+
+.btn-rosita {
+    background-color: var(--rosita-red);
+    color: white;
+    margin-top: auto; /* Empuja el botón siempre al final */
+}
+
+/* --- RESPONSIVIDAD --- */
+@media (max-width: 768px) {
+    .display-4 { font-size: 2.5rem; }
+    .img-container { height: 160px; }
+}
